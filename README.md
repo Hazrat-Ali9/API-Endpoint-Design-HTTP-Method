@@ -1,11 +1,5 @@
 # 🚀 API Endpoint Design & HTTP Methods Engineering
 
-\<p align="center">   \<strong>Designing Clean, Consistent, Scalable, and RESTful APIs\</strong> \</p>
-
-\<p align="center">   A comprehensive engineering guide to REST API endpoint design, HTTP methods, resource modeling, request-response standards, API versioning, error handling, and production-ready backend architecture. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/API-Design-blue?style=for-the-badge](https://img.shields.io/badge/API-Design-blue?style=for-the-badge)" alt="API Design"/>   \<img src="[https://img.shields.io/badge/REST-Architecture-green?style=for-the-badge](https://img.shields.io/badge/REST-Architecture-green?style=for-the-badge)" alt="REST Architecture"/>   \<img src="[https://img.shields.io/badge/HTTP-Methods-orange?style=for-the-badge](https://img.shields.io/badge/HTTP-Methods-orange?style=for-the-badge)" alt="HTTP Methods"/>   \<img src="[https://img.shields.io/badge/Backend-Engineering-purple?style=for-the-badge](https://img.shields.io/badge/Backend-Engineering-purple?style=for-the-badge)" alt="Backend Engineering"/> \</p>
-
 ---
 
 ## 📌 Overview
@@ -722,12 +716,4 @@ Software Engineer | Full-Stack Developer | Backend Engineering Enthusiast | AI/M
 - LinkedIn: [Hazrat Ali](https://www.linkedin.com/in/hazratali9/)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Design Better APIs. Build Reliable Systems. Engineer for Scale.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Star this repository if you find it useful!
-\</p>
 
